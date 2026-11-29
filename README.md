@@ -6,13 +6,13 @@
 
 Extra Pulumi utilities and resources for the Python runtime.
 
-## ✨ Features
+## Features
 
 - Shortcuts for working with Pulumi resources, such as transforms, stack references, and template rendering
 - Pulumi transforms to automatically tag (AWS) or label (GCP) resources
 - Pulumi policies to require description (or tag/label if unsupported) on resources (both AWS and GCP)
 
-## 🚀 Quick start
+## Quick start
 
 The most common use case for `pulumi-extra` is auto-tagging AWS resources and auto-labeling GCP resources. For example, in your stack's `__main__.py` file:
 
@@ -86,10 +86,10 @@ $ pulumi preview \
 
 See the [documentation](https://lasuillard-s.github.io/pulumi-extra/) for the full list of supported utilities.
 
-## 💖 Contributing
+## Contributing
 
 Please refer to [CONTRIBUTING.md](./CONTRIBUTING.md) for more information on how to contribute to this project.
 
-## 📜 License
+## License
 
 This project is licensed under the MIT License.

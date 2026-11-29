@@ -1,12 +1,12 @@
-# ❤️‍🔥 Contributing to this project
+# Contributing to this project
 
 Thank you for your interest in contributing to **pulumi-extra**.
 
-## 🐛 Reporting issues
+## Reporting issues
 
 Please report issues in our [GitHub repository](https://github.com/lasuillard-s/pulumi-extra/issues). Before submitting an issue, please search for existing issues to avoid duplicates.
 
-## 🏗️ Project overview
+## Project overview
 
 This project provides extra utilities and resources for Pulumi Python programs.
 
@@ -14,7 +14,7 @@ This project provides extra utilities and resources for Pulumi Python programs.
 - AWS/GCP helpers: Auto-tagging and auto-labeling utilities for cloud resources
 - Pulumi policies: Policy pack policies for required tags, labels, and descriptions
 
-### 🛠️ Tech stack
+### Tech stack
 
 This project uses the following tech stack:
 
@@ -24,7 +24,7 @@ This project uses the following tech stack:
 - [pytest](https://docs.pytest.org/en/latest) and [nox](https://nox.thea.codes/en/stable/) for testing
 - [MkDocs](https://www.mkdocs.org) for documentation
 
-### 📂 Key directory structure
+### Key directory structure
 
 - `docs/`: Project documentation
 - `pulumi_extra/`: The project's Python package source code
@@ -35,11 +35,11 @@ This project uses the following tech stack:
 - `noxfile.py`: nox test configuration
 - `pyproject.toml`: Project dependencies and configuration
 
-## 🔧 Set up the development environment
+## Set up the development environment
 
 For development, the following tools are required:
 
-### ❄️ Tools managed via Nix Flakes
+### Tools managed via Nix Flakes
 
 This repository uses [Nix Flakes](https://nix.dev/concepts/flakes.html) to manage development tools. The following tools are automatically installed when `nix` is available:
 
@@ -52,17 +52,17 @@ Simply run `nix develop` to enter the development environment, then run `just in
 
 If you prefer using a [Dev Container](https://containers.dev), an example configuration file ([`devcontainer.json`](./.devcontainer.example/devcontainer.json)) is provided with Nix and Docker-in-Docker pre-installed.
 
-## ✅ Verifying changes
+## Verifying changes
 
 Before pushing your code, verify that your changes adhere to the project's coding standards. Run `just ci` to execute all necessary linters, formatters, and tests.
 
 Alternatively, use the `pre-commit` hooks to handle formatting, linting, type checking, and quick pytest feedback automatically.
 
-## ✨ Submitting changes
+## Submitting changes
 
 Please feel free to submit pull requests on GitHub. Before opening a PR, ensure your changes pass all checks by running `just ci`.
 
-## 🚀 Release process
+## Release process
 
 The package will be published to PyPI. To release a new version, follow these steps:
 
