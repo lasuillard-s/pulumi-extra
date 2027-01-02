@@ -19,15 +19,15 @@ dev = [
   "mkdocs~=1.6.1",
   "mkdocs-material~=9.8.0",
   "mkdocstrings[python]~=1.0.6",
-  "mypy~=2.4.0",
+  "mypy~=2.5.0",
   "ruff~=0.17.8",
-  "coverage~=7.17.0",
+  "coverage~=7.18.0",
   "pytest-cov>=7,<8",
   "pytest-sugar~=1.1.1",
   "pytest~=9.2.0",
   "nox~=2026.10.20",
   "pulumi-random~=4.21.2",
-  "pulumi-docker~=5.2.0",
+  "pulumi-docker~=5.3.0",
 ]
 
 [project.urls]
